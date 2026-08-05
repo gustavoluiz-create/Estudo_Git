@@ -11,4 +11,8 @@ public class Calculadora {
     public double somar(){
         return num1 + num2;
     }
+
+    public double subtrair(){
+        return num1 - num2;
+    }
 }
