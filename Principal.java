@@ -6,5 +6,6 @@ public class Principal {
 
         System.out.println("Soma: " + calculadora.somar());
         System.out.println("Subtração: " + calculadora.subtrair());
+        System.out.println("Multiplicação: " + calculadora.multiplicar());
     }
 }
